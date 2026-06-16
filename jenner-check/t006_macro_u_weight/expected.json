@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-15T14:37:59.757880Z",
+  "_captured_run_id": "r_019ecbb7c95977c1a0f3e4554dede80b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 8 rows from DATALINES.",
+    "NOTE: Wrote aim1_bulk_b (8 rows, 3 columns).",
+    "NOTE: PROC FORMAT library=WORK",
+    "NOTE: FORMAT weight defined (3 ranges).",
+    "NOTE: PROC SORT data=aim1_bulk_b"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

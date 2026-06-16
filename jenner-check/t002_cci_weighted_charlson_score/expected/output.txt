@@ -1,0 +1,7 @@
+
+  Obs  PAT_MRN_ID  Myocardial infarction  Congestive heart failure  Peripheral Vascular Disease  Diabetes with complications  Cancer  Moderate or Severe Liver Disease  HIV/AIDS  Sum of 17 Charlson Comorbidity Groups  Weighted Sum of 17 Charlson Comorbidity Groups
+-----  ----------  ---------------------  ------------------------  ---------------------------  ---------------------------  ------  --------------------------------  --------  -------------------------------------  ----------------------------------------------
+    1        1001                      1                         1                            0                            1       0                                 0         0                                      3                                               4
+    2        1002                      0                         0                            1                            0       0                                 0         0                                      1                                               1
+    3        1003                      1                         1                            0                            0       0                                 1         1                                      4                                              11
+

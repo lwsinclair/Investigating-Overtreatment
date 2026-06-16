@@ -1,0 +1,39 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: ODS Graphics is OFF.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT ed defined (3 ranges).
+NOTE: FORMAT hct defined (2 ranges).
+NOTE: FORMAT hbg defined (2 ranges).
+NOTE: DATA check
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote check (4 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA aim1_bleed_a
+
+
+NOTE: Read 4 rows from check.
+NOTE: Wrote aim1_bleed_a (4 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA aim1_bleed_b
+
+
+NOTE: Read 4 rows from aim1_bleed_a.
+NOTE: Wrote aim1_bleed_b (4 rows, 26 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

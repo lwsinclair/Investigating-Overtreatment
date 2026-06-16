@@ -1,0 +1,12 @@
+                                    % by Uterine Weight Group by DX: code at surgery                                    
+
+
+  Obs  C_DX_BULK                      high_utweight_c3  COUNT  PERCENT
+-----  ---------  ------------------------------------  -----  -------
+    1          0   < 50th Percentile of Uterine Weight      2       50
+    2          0  50-75th Percentile of Uterine Weight      1       25
+    3          0   >=75th Percentile of Uterine Weight      1       25
+    4          1   < 50th Percentile of Uterine Weight      1       25
+    5          1  50-75th Percentile of Uterine Weight      1       25
+    6          1   >=75th Percentile of Uterine Weight      2       50
+

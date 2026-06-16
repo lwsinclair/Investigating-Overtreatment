@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-15T14:37:56.348398Z",
+  "_captured_run_id": "r_019ecbb7bb647731a36c64f8ca389dd1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 8 rows from DATALINES.",
+    "NOTE: Wrote aim1_bulk_a (8 rows, 9 columns).",
+    "NOTE: PROC UNIVARIATE",
+    "NOTE: Read 1 rows from percentiles.",
+    "NOTE: Wrote pct (1 rows, 3 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

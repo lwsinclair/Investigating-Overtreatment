@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-15T14:38:03.612136Z",
+  "_captured_run_id": "r_019ecbb7d6cc78b299160fab186880b2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 7 rows from DATALINES.",
+    "NOTE: Wrote ICD_9 (7 rows, 4 columns).",
+    "NOTE: PROC SQL",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

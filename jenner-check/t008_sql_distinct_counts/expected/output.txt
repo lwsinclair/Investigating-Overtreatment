@@ -1,0 +1,7 @@
+total_dg_9
+----------
+         6
+c_hospital  n_providers
+----------  -----------
+     SiteA            3
+     SiteB            2

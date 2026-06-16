@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_table1_means_by_race",
+  "source_file": "CHC_overtx_02_analysis_for_github.sas",
+  "source_blob_sha": "771b71e05c7ec2c3fccd2b1aae720ece92f42cb1",
+  "source_commit": "2be2537fd837dffd172d782dccf2e9e7fa311a7c",
+  "tier": "mock_data",
+  "notes": "Descriptive Table 1 via PROC MEANS with CLASS race_six_level, reporting N/median/min/Q1/Q3/max with the MISSING option across the cohort's analysis variables (age, BMI, severity scores, prior-treatment count, weighted CCI). Upstream reads the final analytic file checkJM.r01_aim1_6_1_22_jm; a small table with the same columns is substituted. PROC MEANS statement verbatim from upstream."
+}

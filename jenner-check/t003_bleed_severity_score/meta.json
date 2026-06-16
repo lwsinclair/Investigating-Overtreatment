@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_bleed_severity_score",
+  "source_file": "CHC_overtx_01_data_creation_for_github.sas",
+  "source_blob_sha": "fadf967beff02d8e5533ea9c466cd1486109fe96",
+  "source_commit": "2be2537fd837dffd172d782dccf2e9e7fa311a7c",
+  "tier": "mock_data",
+  "notes": "Bleeding clinical severity score: PROC FORMAT value maps, ED-visit recode (nested if/else), the weighted sum() composite bleed_score, quartile banding, and PROC FREQ + PROC MEANS summaries. Upstream reads indicator vars from confidential libname.hyst_master_JM; a small table with the same indicator columns is substituted. Scoring logic verbatim from upstream."
+}

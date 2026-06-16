@@ -1,0 +1,38 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA cci_1
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote cci_1 (4 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=cci_1
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 4 rows from cci_1.
+NOTE: Wrote cci_1 (4 rows, 13 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA cci_2
+
+
+NOTE: Read 4 rows from cci_1.
+NOTE: Wrote cci_2 (4 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA cci_scores
+
+
+NOTE: Read 4 rows from cci_2.
+NOTE: Wrote cci_scores (3 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=cci_scores
+
+NOTE: PROC PRINT completed: 3 observations printed, 10 variables

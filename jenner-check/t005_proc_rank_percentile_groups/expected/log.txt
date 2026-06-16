@@ -1,0 +1,48 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA r01_aim1
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote r01_aim1 (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC RANK data=r01_aim1 out=Some("ranked_bulk") groups=100
+
+
+NOTE: Read 8 rows from /tmp/work/work/34f0afd9-9e5f-42cb-80e1-45d206e9e82f/r01_aim1.avro.
+NOTE: Wrote /tmp/work/work/34f0afd9-9e5f-42cb-80e1-45d206e9e82f/ranked_bulk.avro (8 rows, 5 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC RANK data=ranked_bulk out=Some("ranked_pain") groups=100
+
+
+NOTE: Read 8 rows from /tmp/work/work/34f0afd9-9e5f-42cb-80e1-45d206e9e82f/ranked_bulk.avro.
+NOTE: Wrote /tmp/work/work/34f0afd9-9e5f-42cb-80e1-45d206e9e82f/ranked_pain.avro (8 rows, 6 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC RANK data=ranked_pain out=Some("ranked_bleed") groups=100
+
+
+NOTE: Read 8 rows from /tmp/work/work/34f0afd9-9e5f-42cb-80e1-45d206e9e82f/ranked_pain.avro.
+NOTE: Wrote /tmp/work/work/34f0afd9-9e5f-42cb-80e1-45d206e9e82f/ranked_bleed.avro (8 rows, 7 columns).
+NOTE: PROC RANK elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA percentile_scores
+
+
+NOTE: Read 8 rows from ranked_bleed.
+NOTE: Wrote percentile_scores (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=percentile_scores
+
+NOTE: PROC PRINT completed: 8 observations printed, 4 variables

@@ -1,0 +1,28 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA icd_9
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote icd_9 (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA check_ICD_9
+
+
+NOTE: Read 10 rows from icd_9.
+NOTE: Wrote check_ICD_9 (10 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table icd_9_counts created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=icd_9_counts
+
+NOTE: PROC PRINT completed: 5 observations printed, 6 variables

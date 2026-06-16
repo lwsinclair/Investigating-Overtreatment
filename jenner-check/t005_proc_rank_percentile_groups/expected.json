@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-15T14:38:55.042120Z",
+  "_captured_run_id": "r_019ecbb8a0aa7cd29bc86bb8ed861f6e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 8 rows from DATALINES.",
+    "NOTE: Wrote r01_aim1 (8 rows, 4 columns).",
+    "NOTE: PROC RANK data=r01_aim1 out=Some(\"ranked_bulk\") groups=100",
+    "NOTE: PROC RANK data=ranked_bulk out=Some(\"ranked_pain\") groups=100",
+    "NOTE: PROC RANK data=ranked_pain out=Some(\"ranked_bleed\") groups=100"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

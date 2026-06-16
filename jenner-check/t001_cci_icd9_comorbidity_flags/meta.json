@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_cci_icd9_comorbidity_flags",
+  "source_file": "CHC_overtx_01_data_creation_for_github.sas",
+  "source_blob_sha": "fadf967beff02d8e5533ea9c466cd1486109fe96",
+  "source_commit": "2be2537fd837dffd172d782dccf2e9e7fa311a7c",
+  "tier": "mock_data",
+  "notes": "Charlson Comorbidity Index ICD-9 flagging (substr pickup + in() code lists -> comorbidity flags, then PROC SQL sum/group by per patient). Upstream reads ICD-9 rows from confidential EHR libname.hosp_diag; a small table with the same PAT_MRN_ID/DIAGNOSIS_CODE_9 shape is substituted. Flagging logic verbatim from upstream."
+}

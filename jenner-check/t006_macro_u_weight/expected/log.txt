@@ -1,0 +1,30 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: ODS Graphics is OFF.
+NOTE: DATA aim1_bulk_b
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote aim1_bulk_b (8 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT weight defined (3 ranges).
+NOTE: PROC SORT data=aim1_bulk_b
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 8 rows from aim1_bulk_b.
+NOTE: Wrote aim1_bulk_b (8 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset FreqOut has 6 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to % by Uterine Weight Group by DX: code at surgery.
+NOTE: PROC PRINT data=FreqOut
+
+NOTE: PROC PRINT completed: 6 observations printed, 4 variables

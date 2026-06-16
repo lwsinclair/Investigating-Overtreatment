@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-06-15T14:37:52.707983Z",
+  "_captured_run_id": "r_019ecbb7ad2779f2a195014b9e606255",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 4 rows from DATALINES.",
+    "NOTE: Wrote cci_1 (4 rows, 13 columns).",
+    "NOTE: PROC SORT data=cci_1",
+    "NOTE: Read 4 rows from cci_1.",
+    "NOTE: PROC SORT statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
